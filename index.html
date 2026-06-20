@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Kant Quiz — Life &amp; Works of Immanuel Kant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="eyebrow">A Philosophy Quiz</div>
+      <h1>The Kant Quiz</h1>
+      <p class="subtitle">The life &amp; works of Immanuel Kant (1724–1804)</p>
+    </header>
+
+    <!-- Start screen -->
+    <section id="start-screen" class="screen start-card">
+      <p>Test your knowledge of the sage of Königsberg.</p>
+      <ul class="rules">
+        <li>14 multiple-choice questions, four answers each.</li>
+        <li>Questions grow harder as you go — from biography to the antinomies.</li>
+        <li>You get the correct answer and a brief explanation after every question.</li>
+      </ul>
+      <button id="start-btn" class="btn-primary">Begin the Critique</button>
+    </section>
+
+    <!-- Quiz screen -->
+    <section id="quiz-screen" class="screen hidden">
+      <div class="topbar">
+        <span>Question <strong id="q-num">1</strong> of <span id="q-total">14</span></span>
+        <span class="badge" id="difficulty">Easy</span>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+
+      <h2 class="question" id="question"></h2>
+      <div class="choices" id="choices"></div>
+      <div class="feedback hidden" id="feedback"></div>
+    </section>
+
+    <!-- Results screen -->
+    <section id="results-screen" class="screen results hidden">
+      <div class="eyebrow">Your Verdict</div>
+      <div class="score-ring" id="final-score">0 / 14</div>
+      <p class="verdict-line" id="final-verdict"></p>
+      <p class="detail" id="final-detail"></p>
+      <button id="restart-btn" class="btn-primary">Play again</button>
+    </section>
+  </main>
+
+  <script src="questions.js"></script>
+  <script src="quiz.js"></script>
+</body>
+</html>
